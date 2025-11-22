@@ -1,0 +1,25 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: ProductSans;
+}
+@font-face {
+    font-family: ProductSans;
+    src: url(../../../assets/fonts/ProductSansRegular.ttf);
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    padding: 20px;
+    font-weight: bold;
+}
+#password_inputbox{
+    font-size: 1.5em;
+    outline: none;
+    border: none;
+    font-weight: bold;
+    background-color: lightgray;
+    padding: 0.5%;
+    border-radius: 10px;
+}

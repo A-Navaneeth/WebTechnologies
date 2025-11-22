@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+
+    <style>
+        input{
+            font-size: 20px;
+        }
+        sup{
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <fieldset style="width: fit-content;">
+        <legend style="font-size: 30px;background-color: blue;color: white; text-align: center;">RegistrationForm</legend>
+            <form action="" style="text-align: center;">
+                <input type="text" name="FirstName" id="firstname_field" placeholder="FirstName" required autofocus> <sup>*</sup>
+                <br>
+                <input type="text" name="LastName" id="lastname_field" placeholder="LastName" required> <sup>*</sup>
+                <br>
+                <input type="tel" name="MobileNumber" id="mobile_field" placeholder="Mobile Number" required> <sup>*</sup>
+                <br>
+                <input type="number" name="AadharNumber" id="aadhar_field" placeholder="Aadhar Number" required value="553244982345" readonly> <sup>*</sup>
+                <br>
+                <input type="text" name="PanNumber" id="pan_field" placeholder="PAN Number" required value="CUNPN7969N" readonly> <sup>*</sup>
+                <br>
+                <br>
+
+                <label for="OTP" style="font-size: 20px;">Enter OTP</label>
+                <input type="text" name="OTP" id="OTP_field" minlength="1" maxlength="1" style="width: 15px; text-align: center;">
+                <input type="text" name="OTP" id="OTP_field" minlength="1" maxlength="1" style="width: 15px; text-align: center;">
+                <input type="text" name="OTP" id="OTP_field" minlength="1" maxlength="1" style="width: 15px; text-align: center;">
+                <input type="text" name="OTP" id="OTP_field" minlength="1" maxlength="1" style="width: 15px; text-align: center;">
+                <input type="text" name="OTP" id="OTP_field" minlength="1" maxlength="1" style="width: 15px; text-align: center;">
+                <input type="text" name="OTP" id="OTP_field" minlength="1" maxlength="1" style="width: 15px; text-align: center;">
+                <br><br>
+                <input type="button" value="Validate OTP" disabled style="background-color: lightgray; border-radius: 15px; border: none; outline: none; cursor:pointer;">
+                <br><br>
+                <input type="time" name="Time" id="time_field" min="9:00" max="18:00">
+                <br><br>
+                <input type="date" name="Date" id="date_field" min="2025-07-05" max="2025-07-10">
+                <br><br>
+                <input type="number" name="Age" id="age_field" min="18" max="" placeholder="Age">
+                <br><br>
+                <textarea name="Address" id="address_field" placeholder="Address" style="background-color: lightgrey; border: none; outline: none; border-radius: 10px; resize: none;" cols="32" rows="5"></textarea>
+                <br><br>
+                <select name="City" id="city_list" style="font-size: 20px;">
+                    <option>--select city--</option>
+                    <optgroup label="Telangana">
+                        <option>Hyderabad</option>
+                        <option>Warangal</option>
+                        <option>Khammam</option>
+                    </optgroup>
+                    <optgroup label="AndhraPradesh">
+                        <option>Vijayawada</option>
+                        <option>Vishakapatnam</option>
+                        <option>Kurnool</option>
+                    </optgroup>
+                    <optgroup label="TamilNadu">
+                        <option>Chennai</option>
+                        <option>Coimbatore</option>
+                        <option>Pondicherry</option>
+                    </optgroup>
+                </select>
+                <br><br>
+                <input type="text" name="Course" id="course_field" placeholder="Course" list="course_datalist">
+                <datalist id="course_datalist">
+                    <option>Artificial Intelligence</option>
+                    <option>Machine Learning</option>
+                    <option>Data Sciences</option>
+                    <option>Full Stack Development</option>
+                    <option>MERN Stack Development</option>
+                </datalist>
+                <br><br>
+                <input type="submit" value="Register" style="border: none; background-color: blue; color: white; border-radius: 15px; cursor:pointer;">
+                <input type="reset" value="Cancel" style="border: none; background-color: blue; color: white; border-radius: 15px; cursor:pointer;">
+            </form>
+    </fieldset>
+</body>
+</html>

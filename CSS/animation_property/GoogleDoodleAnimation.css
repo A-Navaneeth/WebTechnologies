@@ -1,0 +1,146 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: ProductSans;
+    src: url(../../assets/fonts/ProductSansBold.ttf);
+}
+#google_doodle_container{
+    font-family: ProductSans;
+    font-size: 100px;
+    position: absolute;
+    top: 180px;
+    left: 450px;
+}
+.google_doodles{
+    float: left;
+}
+.text_royalblue{
+    color: royalblue;
+}
+.text_red{
+    color: red;
+}
+#uppercase_g_letter{
+    animation-name: toAnimateUpperCaseGLetter;
+    animation-duration: 1000ms;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+#first_o_letter{
+    animation-name: toAnimateFirstOLetter;
+    animation-duration: 1000ms;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+#second_o_letter{
+    color: orange;
+    animation-name: toAnimateSecondOLetter;
+    animation-duration: 750ms;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+#lowercase_g_letter{
+    animation-name: toAnimateLowerCaseGLetter;
+    animation-duration: 700ms;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: ease-in;
+}
+#l_letter{
+    color: green;
+    animation-name: toAnimateLLetter;
+    animation-duration: 2000ms;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: linear;
+    animation-fill-mode: both;
+}
+#e_letter{
+    /* animation-name: toAnimateELetter;
+    animation-duration: 1000ms;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: linear; */
+    animation: toAnimateELetter 700ms linear infinite alternate;
+}
+/* animation logics */
+@keyframes toAnimateUpperCaseGLetter {
+    /* first frame */
+    from{
+        transform: rotateY(360deg);
+    }
+    /* second frame */
+    50%{
+        transform: rotateY(-360deg);
+    }
+    /* third frame */
+    75%{
+        transform: translateY(-100px);
+    }
+    /* fourth frame */
+    to{
+        transform: translateY(100px);
+    }
+}
+@keyframes toAnimateFirstOLetter {
+    /* first frame */
+    from{
+        transform: rotateX(-360deg);
+    }
+    /* second frame */
+    50%{
+        transform: rotateX(360deg);
+    }
+    /* third frame */
+    75%{
+        transform: translateY(100px);
+    }
+    /* fourth frame */
+    to{
+        transform: translateY(-100px);
+    }
+}
+@keyframes toAnimateSecondOLetter {
+    /* first frame */
+    from{
+        transform: translateY(100px) ;
+    }
+    /* second frame */
+    50%{
+        transform: skew(360deg,360deg);
+    }
+    
+}
+@keyframes toAnimateLowerCaseGLetter {
+    /* first frame */
+    from{
+        transform: scale(1.2);
+    }
+    /* second frame */
+    to{
+        transform: scale(0.75);
+    }
+}
+@keyframes toAnimateLLetter {
+    /* first frame */
+    from{
+        transform: translateY(100px) rotateZ(360deg);
+    }
+    /* second frame */
+    to{
+        transform: translateY(-100px) ;
+    }
+}
+@keyframes toAnimateELetter {
+    /* first frame */
+    from{
+        transform: scale(0.75) rotateZ(-20deg);
+    }
+    /* second frame */
+    to{
+        transform: scale(1.2) rotateZ(-20deg);
+    }
+}

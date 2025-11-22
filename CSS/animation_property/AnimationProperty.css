@@ -1,0 +1,47 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+#red_block_container{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    border-radius: 50%;
+    cursor: pointer;
+}
+#red_block_container:hover{
+    /* Animation Properties */
+    animation-name: redBlockContainerUnderGoW;
+    animation-duration: 1500ms;
+    /* animation-delay: 2s; */
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+}
+/* Animation logic */
+@keyframes redBlockContainerUnderGoW {
+    /* first frame */
+    0%{
+        transform: translateY(0px);
+    }
+    /* second frame */
+    25%{
+        transform: translateY(460px) scale(0);
+        background-color: yellow;
+    }
+    /* third frame */
+    50%{
+        transform: translate(230px,230px) scale(2);
+        background-color: blue;
+    }
+    /* fourth frame */
+    75%{
+        transform: translate(460px,460px) scale(0);
+        background-color: green;
+    }
+    /* fifth frame */
+    100%{
+        transform: translateX(460px);
+        background-color: orange;
+    }
+}

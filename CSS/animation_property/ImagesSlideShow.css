@@ -1,0 +1,66 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: ProductSans;
+}
+@font-face {
+    font-family: ProductSans;
+    src: url(../../assets/fonts/ProductSansRegular.ttf);
+}
+body{
+    background-color: black;
+    height: 550px;
+}
+#images_sildeshow_heading{
+    font-size: 60px;
+    color: orange;
+    position: absolute;
+    left: 32%;
+    top: 3%;
+}
+#images_slideshow{
+    width: 50%;
+    height: 60%;
+    background-image: url(../../assets/images/Forest.jpg);
+    background-size: 100% 100%;
+    background-position: center;
+    position: absolute;
+    top: 25%;
+    left: 25%;
+    border-radius: 50px;
+    cursor: pointer;
+}
+#images_slideshow:hover{
+    animation-name: toAnimateImagesSlideShow;
+    animation-duration: 20000ms;
+    animation-iteration-count: infinite;
+}
+/* animation logic */
+@keyframes toAnimateImagesSlideShow {
+    from{
+        background-image: url(../../assets/images/Forest.jpg);
+        background-size: 100% 100%;
+        background-position: center;
+    }
+    25%{
+        background-image: url(../../assets/images/HimalayaMountains.jpg);
+        background-size: 100% 100%;
+        background-position: center;
+    }
+    50%{
+        background-image: url(../../assets/images/MountFuji.jpg);
+        background-size: 100% 100%;
+        background-position: center;
+    }
+    75%{
+        background-image: url(../../assets/images/Ocean.jpg);
+        background-size: 100% 100%;
+        background-position: center;
+    }
+    to{
+        background-image: url(../../assets/images/River.jpg);
+        background-size: 100% 100%;
+        background-position: center;
+    }
+}

@@ -1,0 +1,25 @@
+.color_gradient_containers{
+    width: 200px;
+    height: 200px;
+}
+#linear_gradient_container{
+    background-image: linear-gradient(30deg,orange,white,green);
+}
+
+#radial_gradient_container{
+    background-image: radial-gradient(circle at bottom right,violet,indigo,blue,green,yellow,orange,red);
+}
+
+#conic_gradient_container{
+    background-image: conic-gradient(violet,indigo,blue,green,yellow,orange,red);
+}
+
+#basketball_image_container{
+    width: 500px;
+    height: 500px;
+    background-color: orange;
+    background-image: url(../../../assets/images/basketballimage.png);
+    background-size: 10%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
